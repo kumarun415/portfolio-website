@@ -63,6 +63,32 @@ const certificates = [
 
     },
 
+    {
+    id: 6,
+    title: "Practice Strings",
+    issuer: "CodeChef",
+    date: "October 31, 2026",
+    category: "DSA",
+    image: "/certificates/codechef-practice-strings.jpg",
+    view: "/certificates/codechef-practice-strings.pdf",
+    description:
+        "Completed all practice problems in the Practice Strings learning track on CodeChef.",
+    verify: "",
+},
+
+{
+    id: 7,
+    title: "500 Difficulty Rating",
+    issuer: "CodeChef",
+    date: "October 31, 2026",
+    category: "Competitive Programming",
+    image: "/certificates/codechef-500-rating.jpg",
+    view: "/certificates/codechef-500-rating.pdf",
+    description:
+        "Completed all practice problems in the 500 Difficulty Rating learning track on CodeChef.",
+    verify: "",
+},
+
 ];
 
 export default certificates;
